@@ -17,7 +17,7 @@
 [home]: /devdigital/practice-guide-dotnet-restful-api/wiki
 [rest]: /devdigital/practice-guide-dotnet-restful-api/wiki/REST
 [uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/URIs
-[levels-of-service]: /devdigital/practice-guide-dotnet-restful-api/wiki/LevelsOfService
+[levels-of-service]: /devdigital/practice-guide-dotnet-restful-api/wiki/Levels-Of-Service
 [resources-vs-representations]: /devdigital/practice-guide-dotnet-restful-api/wiki/Resources-vs-Representations
 [http-methods]: /devdigital/practice-guide-dotnet-restful-api/wiki/HTTP-Methods
 [crud]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD
