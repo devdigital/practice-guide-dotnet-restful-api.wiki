@@ -1,5 +1,3 @@
-## General Principles   
-
 #### Favour Nouns over Verbs
 
 As HTTP offers HTTP methods or verbs within an HTTP request, a client already has a mechanism available for specifying the action that they wish to take on a resource. Therefore, your URIs should not contain verbs, but rather the nouns that describe the resource that the client will take action on:
