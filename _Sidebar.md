@@ -7,6 +7,8 @@
     * [Resources vs Representations][resources-vs-representations]
     * [HTTP Methods][http-methods]
     * [CRUD][crud]
+* API Design
+    * [Cool URIs][cool-uris]
 
 [home]: /devdigital/practice-guide-dotnet-restful-api/wiki
 [rest]: /devdigital/practice-guide-dotnet-restful-api/wiki/REST
@@ -15,3 +17,4 @@
 [resources-vs-representations]: /devdigital/practice-guide-dotnet-restful-api/wiki/Resources-vs-Representations
 [http-methods]: /devdigital/practice-guide-dotnet-restful-api/wiki/HTTP-Methods
 [crud]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD
+[cool-uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/Cool-URIs
