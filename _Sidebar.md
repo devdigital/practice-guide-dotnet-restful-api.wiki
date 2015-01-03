@@ -8,4 +8,4 @@
 [home]: /devdigital/practice-guide-dotnet-restful-api/wiki
 [uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/URIs
 [levels-of-service]: /devdigital/practice-guide-dotnet-restful-api/wiki/LevelsOfService
-[resources-vs-representations]: /devdigital/practice-guide-dotnet-restful-api/wiki/ResourcesVsRepresentations
+[resources-vs-representations]: /devdigital/practice-guide-dotnet-restful-api/wiki/Resources-vs-Representations
