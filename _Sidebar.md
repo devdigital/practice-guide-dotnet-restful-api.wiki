@@ -11,6 +11,8 @@
     * [Cool URIs][cool-uris]
     * [General Principles][general-principles]
     * [CRUD Endpoints][crud-endpoints]
+* .NET
+    * [Web API][web-api]
 
 [home]: /devdigital/practice-guide-dotnet-restful-api/wiki
 [rest]: /devdigital/practice-guide-dotnet-restful-api/wiki/REST
@@ -23,3 +25,5 @@
 [cool-uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/Cool-URIs
 [general-principles]: /devdigital/practice-guide-dotnet-restful-api/wiki/General-Principles
 [crud-endpoints]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Endpoints
+
+[web-api]: /devdigital/practice-guide-dotnet-restful-api/wiki/Web-API
