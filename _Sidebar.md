@@ -12,4 +12,4 @@
 [uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/URIs
 [levels-of-service]: /devdigital/practice-guide-dotnet-restful-api/wiki/LevelsOfService
 [resources-vs-representations]: /devdigital/practice-guide-dotnet-restful-api/wiki/Resources-vs-Representations
-[http-methods]: /devdigital/practice-guide-dotnet-restful-api/wiki/Http-Methods
+[http-methods]: /devdigital/practice-guide-dotnet-restful-api/wiki/HTTP-Methods
