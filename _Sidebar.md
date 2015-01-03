@@ -7,6 +7,7 @@
     * [Resources vs Representations][resources-vs-representations]
     * [HTTP Methods][http-methods]
     * [CRUD][crud]
+* [General Principles][general-principles]
 * API Design
     * [Cool URIs][cool-uris]
 
@@ -17,4 +18,5 @@
 [resources-vs-representations]: /devdigital/practice-guide-dotnet-restful-api/wiki/Resources-vs-Representations
 [http-methods]: /devdigital/practice-guide-dotnet-restful-api/wiki/HTTP-Methods
 [crud]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD
+[general-principles]: /devdigital/practice-guide-dotnet-restful-api/wiki/General-Principles
 [cool-uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/Cool-URIs
