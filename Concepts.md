@@ -4,10 +4,6 @@ TODO
 
 [Web API](http://www.asp.net/web-api) is Microsoft's recommended framework for developing RESTful services.
 
-### Resources vs Representations
-
-TODO
-
 ### HTTP Methods (or Verbs)
 
 HTTP defines methods (also known as *verbs*) to indicate the desired action on a particular resource.
