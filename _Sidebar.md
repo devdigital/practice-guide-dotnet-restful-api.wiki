@@ -1,4 +1,4 @@
 # Menu
 * [Home][home]
 
-[home]: /wiki
+[home]: /devdigital/practice-guide-dotnet-restful-api/wiki
