@@ -1,5 +1,3 @@
-## Microsoft Web API
-
 TODO
 
 ### Authentication
