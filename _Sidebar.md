@@ -1,4 +1,4 @@
-# RESTful Services Practice Guide
+# Menu
 * [Home][home]
 
 [home]: https://github.com/devdigital/practice-guide-dotnet-restful-api/wiki
