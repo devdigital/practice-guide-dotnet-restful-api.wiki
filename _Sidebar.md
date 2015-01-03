@@ -4,4 +4,4 @@
     * [URIs][uris]
 
 [home]: /devdigital/practice-guide-dotnet-restful-api/wiki
-[uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/Uris
+[uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/URIs
