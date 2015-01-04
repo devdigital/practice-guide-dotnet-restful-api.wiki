@@ -12,6 +12,7 @@
 * API Design
     * [Cool URIs][cool-uris]
     * [URI Design][uri-design]
+    * [Representation Design][representation-design]
     * [CRUD Endpoints][crud-endpoints]
         * [Create][crud-create]
         * [Read][crud-read]
@@ -32,6 +33,7 @@
 
 [cool-uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/Cool-URIs
 [uri-design]: /devdigital/practice-guide-dotnet-restful-api/wiki/URI-Design
+[representation-design]: /devdigital/practice-guide-dotnet-restful-api/wiki/Representation-Design
 [crud-endpoints]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Endpoints
 [crud-create]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Create
 [crud-read]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Read
