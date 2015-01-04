@@ -98,3 +98,23 @@ Here, *ForeName* and *UpdatedDate* refer to database table columns, and the clie
 ```
 
 Here, forename and sort are design led, and the range of possible domain values for the sort parameter are limited and documented in the API. The URI is implementation agnostic. It may be using a relational database, or it may be using another form of persistence, e.g. a document database. Changing the implementation won't affect the URI, thus making the URI 'cool'.
+
+#### Use SSL Always
+
+No exceptions.
+
+TODO
+
+#### Host Your API Using a Subdomain or API Path
+
+TODO
+
+```
+https://www.mydomain.com/api/users
+```
+
+OR
+
+```
+https://api.mydomain.com/users
+```
