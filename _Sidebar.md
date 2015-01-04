@@ -7,6 +7,7 @@
     * [Resources vs Representations][resources-vs-representations]
     * [Media Types][media-types]
     * [HTTP Methods][http-methods]
+    * [Status Codes][status-codes]
     * [CRUD][crud]
 * API Design
     * [Cool URIs][cool-uris]
@@ -22,6 +23,7 @@
 [resources-vs-representations]: /devdigital/practice-guide-dotnet-restful-api/wiki/Resources-vs-Representations
 [media-types]: /devdigital/practice-guide-dotnet-restful-api/wiki/Media-Types
 [http-methods]: /devdigital/practice-guide-dotnet-restful-api/wiki/HTTP-Methods
+[status-codes]: /devdigital/practice-guide-dotnet-restful-api/wiki/Status-Codes
 [crud]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD
 
 [cool-uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/Cool-URIs
