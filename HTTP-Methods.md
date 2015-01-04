@@ -26,16 +26,20 @@ In contrast, an idempotent method does have side effects on the resource, but wh
 
 Note that all safe methods are also idempotent, but not all idempotent methods are safe.
 
+#### Cacheable Methods
+
+A cacheable method is one that can potentially receive a cached response from an intermediary such as a proxy or gateway.
+
 #### Method Summary
 
-| HTTP Method | Idempotent? | Safe? |
-|-------------|-------------|-------|
-| HEAD        | Yes         | Yes   |
-| OPTIONS     | Yes         | Yes   |
-| GET         | Yes         | Yes   |
-| POST        | No          | No    |
-| PUT         | Yes         | No    |
-| DELETE      | Yes         | No    |
-| PATCH       | No          | No    |
+| HTTP Method | Idempotent? | Safe? | Cacheable? |
+|-------------|-------------|-------|------------|
+| OPTIONS     | Yes         | Yes   | No         |
+| HEAD        | Yes         | Yes   | Yes        |
+| GET         | Yes         | Yes   | Yes        |
+| POST        | No          | No    | No         |
+| PUT         | Yes         | No    | No         |
+| DELETE      | Yes         | No    | No         |
+| PATCH       | No          | No    | No         |
 
 Note that PATCH is defined as neither idempotent or safe. Depending on how PATCH is implemented, it *could* be idempotent, however it may not be. For example, the entity sent in a PATCH request may define *from* and *to* values for different entity fields, therefore the effect of executing the request once will be different to N times (subsequent times would result in a failure response as the *from* value no longer exists).
