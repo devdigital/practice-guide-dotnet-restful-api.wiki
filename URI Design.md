@@ -60,26 +60,6 @@ TODO
 /orders/:orderid/order-lines
 ```
 
-#### Favour camelCase in JSON Responses
-
-TODO
-
-**Avoid**
-```
-{
-   "id": 3,
-   "order_lines": [ ... ]
-}
-```
-
-**Recommended**
-```
-{
-   "id": 3,
-   "orderLines": [ ... ]
-}
-```
-
 #### Keep them Clean
 
 You should aim for clean, succient, descriptive URIs that are instinctive to any clients using your API. For example:
