@@ -1,6 +1,6 @@
 ## Read Collection With Elements
 
-** Request **
+**Request**
 
 ```
 GET /users
