@@ -5,6 +5,7 @@
     * [URIs][uris]
     * [Levels of Service][Levels-of-Service]
     * [Resources vs Representations][resources-vs-representations]
+    * [Media Types][media-types]
     * [HTTP Methods][http-methods]
     * [CRUD][crud]
 * API Design
@@ -19,6 +20,7 @@
 [uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/URIs
 [levels-of-service]: /devdigital/practice-guide-dotnet-restful-api/wiki/Levels-Of-Service
 [resources-vs-representations]: /devdigital/practice-guide-dotnet-restful-api/wiki/Resources-vs-Representations
+[media-types]: /devdigital/practice-guide-dotnet-restful-api/wiki/Media-Types
 [http-methods]: /devdigital/practice-guide-dotnet-restful-api/wiki/HTTP-Methods
 [crud]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD
 
