@@ -60,6 +60,18 @@ TODO
 /orders/:orderid/order-lines
 ```
 
+#### Use Forward Slashes For Relationships
+
+TODO
+
+#### Do Not Use Trailing Forward Slashes
+
+TODO
+
+#### Do Not Use File Extensions
+
+TODO
+
 #### Keep them Clean
 
 You should aim for clean, succient, descriptive URIs that are instinctive to any clients using your API. For example:
