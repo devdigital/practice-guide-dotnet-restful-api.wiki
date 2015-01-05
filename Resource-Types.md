@@ -31,5 +31,6 @@ Represents a collection, but one that is managed by the client. The server will 
 Used for verbs that cannot be easily mapped to one of the HTTP methods, for example an action that isn't a typical CRUD operation on a resource:
 
 ```
-/
+/documents/{documentId}/read
+/video/{videoId}/star
 ```
