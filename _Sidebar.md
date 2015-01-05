@@ -5,6 +5,7 @@
     * [URIs][uris]
     * [Levels of Service][Levels-of-Service]
     * [Resources vs Representations][resources-vs-representations]
+    * [Resource Types][resource-types]
     * [Media Types][media-types]
     * [HTTP Methods][http-methods]
     * [Status Codes][status-codes]
@@ -27,6 +28,7 @@
 [uris]: /devdigital/practice-guide-dotnet-restful-api/wiki/URIs
 [levels-of-service]: /devdigital/practice-guide-dotnet-restful-api/wiki/Levels-Of-Service
 [resources-vs-representations]: /devdigital/practice-guide-dotnet-restful-api/wiki/Resources-vs-Representations
+[resource-types]: /devdigital/practice-guide-dotnet-restful-api/wiki/Resource-Types
 [media-types]: /devdigital/practice-guide-dotnet-restful-api/wiki/Media-Types
 [http-methods]: /devdigital/practice-guide-dotnet-restful-api/wiki/HTTP-Methods
 [status-codes]: /devdigital/practice-guide-dotnet-restful-api/wiki/Status-Codes
