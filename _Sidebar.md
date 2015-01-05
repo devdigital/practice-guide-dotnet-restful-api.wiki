@@ -10,7 +10,7 @@
     * [HTTP Methods][http-methods]
     * [Status Codes][status-codes]
     * [CRUD][crud]
-* API Design
+* Design
     * [Cool URIs][cool-uris]
     * [URI Design][uri-design]
     * [Representation Design][representation-design]
