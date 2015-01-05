@@ -7,9 +7,13 @@ The HTTP verbs align well with the CRUD (Create, Read, Update, Delete) operation
 | Update         | PUT         |
 | Delete         | DELETE      |
 
-#### POST vs PUT
+## POST vs PUT
 
-There is a misconception that the difference between POST and PUT is that POST is used for create/insert, and PUT is used for updates. However, both verbs can be used for either operation. The real difference is the fact that PUT is idempotent, and POST is not.
+There is a misconception that the difference between POST and PUT is that POST is used for create/insert, and PUT is used for updates. However, PUT can be used for both creates and updates, and there is some ambiguity over whether POST can also be used for updates - but strictly it should only be used for inserts.
+
+*The real difference between PUT and POST is that PUT is idempotent and POST is not.*
+
+## Using PUT for Creates/Inserts
 
 For example, you may use POST to insert a new user:
 
