@@ -86,6 +86,15 @@ TODO
 
 TODO
 
+## Use {camelCase} With Braces to Document URI Variables
+
+TODO
+
+```
+/users/{username}
+/users/{username}/books/{bookTitle}
+```
+
 ## Keep them Clean
 
 You should aim for clean, succient, descriptive URIs that are instinctive to any clients using your API. For example:
