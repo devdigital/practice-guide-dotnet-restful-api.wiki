@@ -93,6 +93,7 @@ TODO
 ```
 /users/{username}
 /users/{username}/books/{bookTitle}
+/users/{username}/favourites/{favouriteId}
 ```
 
 ## Keep them Clean
