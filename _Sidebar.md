@@ -20,6 +20,9 @@
         * [Update][crud-update]
         * [Delete][crud-delete]
     * [Controller Resources][controller-resources]
+    * [Paging][paging]
+    * [Filtering][filtering]
+    * [Searching][searching]
     * [Caching][caching]
 * Implementation
     * [Stay Agnostic][stay-agnostic]
@@ -46,6 +49,9 @@
 [crud-delete]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Delete
 [controller-resources]: /devdigital/practice-guide-dotnet-restful-api/wiki/Controller-Resources
 [caching]: /devdigital/practice-guide-dotnet-restful-api/wiki/Caching
+[paging]: /devdigital/practice-guide-dotnet-restful-api/wiki/Paging
+[filtering]: /devdigital/practice-guide-dotnet-restful-api/wiki/Filtering
+[searching]: /devdigital/practice-guide-dotnet-restful-api/wiki/Searching
 
 [stay-agnostic]: /devdigital/practice-guide-dotnet-restful-api/wiki/Stay-Agnostic
 [web-api]: /devdigital/practice-guide-dotnet-restful-api/wiki/Web-API
