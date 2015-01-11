@@ -19,7 +19,7 @@ PUT /bookmarks/my-bookmark
 
 The difference here is that with a store resource, the client chooses the identifier (in this case 'my-bookmark'), unlike a POST against a collection resource where the server adds the resource and generates the identifier.
 
-The PUT operation is idempotent, because if the resource already exists in the store, then it is overwritten.
+The PUT operation is idempotent, because if the resource already exists in the store, then it is overwritten. This isn't the case with the POST against a collection resource, where the server will continue to add new resources with each request.
 
 ## Use Status Code 201 ('Created') To Indicate a Successful Resource Creation
 
