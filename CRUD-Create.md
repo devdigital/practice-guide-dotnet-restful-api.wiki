@@ -1,4 +1,12 @@
-## Use POST to Insert a 
+## Use POST to Insert a New 
+
+```
+POST /documents
+{
+    "type": "invoice",
+    ...
+}
+```
 
 ## Use Status Code 201 ('Created') To Indicate a Successful Resource Creation
 
@@ -19,3 +27,33 @@ If the representation is small enough, and particularly if it's values may diffe
 This saves the client having to do a further GET request on the document resource URI included in the response's Location header.
 
 TODO
+
+## Use Status Code 415 ('Unsupported Media Type') is the Request Entity Is In An Unsupported Format
+
+If your API supports JSON only for example, and the client sends a request body in XML, use a 415 status code in the response to signify to the client that the format is unsupported.
+
+## Use Status Code 400 ('Bad Request') if the Request Entity Is Malformed
+
+If the client has not formed the entity correctly in the request, then use a 400 status code response. This informs the client that they shouldn't repeat the request without modifications.
+
+For example, the client may have missed a required property, or the data type for a property may be invalid.
+
+```
+POST /documents
+{
+    ... missing required 'name' property
+}
+```
+
+## Use Status Code 422 ('Unprocessable Entity') if the Request Entity Is Semantically Inaccurate
+
+In cases where the request entity is well shaped and contains valid property types, but the entity is still unprocessable, use a 422 status response code.
+
+For example, if a user changes their password to a blacklisted word:
+
+```
+PUT /users/{userId}
+{
+    "password": "blacklisted"
+}
+```
