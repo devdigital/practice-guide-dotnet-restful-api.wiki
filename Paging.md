@@ -1,4 +1,4 @@
-#### Use the Querystring to Paginate Collection or Store Resources
+#### Use the Query String to Paginate Collection or Store Resources
 
 TODO
 
