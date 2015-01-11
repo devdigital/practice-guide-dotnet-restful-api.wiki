@@ -1,8 +1,8 @@
-## Favour JSON for Data Over Other Media Types
+#### Favour JSON for Data Over Other Media Types
 
 TODO
 
-## Use camelCase in JSON Responses
+#### Use camelCase in JSON Responses
 
 TODO
 
