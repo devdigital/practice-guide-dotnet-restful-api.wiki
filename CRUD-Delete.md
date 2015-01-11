@@ -6,7 +6,15 @@ You should use DELETE to remove a document resource from a collection or store r
 DELETE /users/{userId}
 ```
 
-## Deletes
+## Deletes On Existing Document Resources Should Return Status Code 204 ('No Content')
+
+TODO
+
+## Deletes On Non-Existing Document Resources Must Return Status Code 404 ('Not Found')
+
+Idempotency does not include status codes.
+
+TODO
 
 ## Deletes Should Result in the Document Resource Being Unavailable
 
