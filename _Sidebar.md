@@ -50,10 +50,12 @@
 [crud-update]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Update
 [crud-delete]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Delete
 [controller-resources]: /devdigital/practice-guide-dotnet-restful-api/wiki/Controller-Resources
-[caching]: /devdigital/practice-guide-dotnet-restful-api/wiki/Caching
 [paging]: /devdigital/practice-guide-dotnet-restful-api/wiki/Paging
 [filtering]: /devdigital/practice-guide-dotnet-restful-api/wiki/Filtering
 [searching]: /devdigital/practice-guide-dotnet-restful-api/wiki/Searching
+[caching]: /devdigital/practice-guide-dotnet-restful-api/wiki/Caching
+[versioning]: /devdigital/practice-guide-dotnet-restful-api/wiki/Versioning
+[security]: /devdigital/practice-guide-dotnet-restful-api/wiki/Security
 
 [stay-agnostic]: /devdigital/practice-guide-dotnet-restful-api/wiki/Stay-Agnostic
 [web-api]: /devdigital/practice-guide-dotnet-restful-api/wiki/Web-API
