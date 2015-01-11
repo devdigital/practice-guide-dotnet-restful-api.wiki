@@ -40,7 +40,7 @@ PUT /users/john
 
 With PUT, if the resource doesn't exist at the specified URI, then it can be created, rather than returning an error response. If the resource does exist, then an update can occur. Note that a PUT, unlike a POST, is idempotent.
 
-## Using POST for updates?
+#### Using POST for updates?
 
 It is technically possible of course to use a POST along with a document resource URI to signify an update to an existing resource:
 
