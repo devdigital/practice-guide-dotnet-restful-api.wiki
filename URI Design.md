@@ -17,7 +17,7 @@ As HTTP offers HTTP methods (or *verbs*) within an HTTP request, a client alread
 
 E.g. Using the GET or DELETE HTTP verb with the above document resource URI specifies the action.
 
-#### Use Plurals for Collection Resource or Store URIs
+#### Use Plurals for Collection Resource or Store Resources
 
 You should use plurals to represent a collection of resources. Clients can perform actions against a specific resource using an additional resource identifier.
 
