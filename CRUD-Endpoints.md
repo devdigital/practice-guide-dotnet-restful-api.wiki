@@ -1,9 +1,14 @@
-| Resource                  | GET                      | POST                      | PUT                         | DELETE
-|---------------------------|--------------------------|---------------------------|-----------------------------|-------
-| /users                    | Retrieves the collection | Create an additional item | Updates collection or Error | Error
-| /users/123 (existing)     | Retrieves the item       | Updates item or Error     | Updates item                | Deletes the item
-| /users/123 (non-existing) | Error                    | Error                     | Creates the item            | Error
+## Recommended Responses
 
-Note that performing a DELETE on a collection returns an error response. The reason is because DELETE should be idempotent. If the collection is deleted, then repeated requests could end up deleting different collections that have been repopulated.
+| Resource                  | Example         | GET                      | POST                      | PUT                         | DELETE
+|---------------------------|-----------------|--------------------------|---------------------------|-----------------------------|-----------------
+| Document (existing)       | /users/123      | Retrieves the item       | Error                     | Updates item                | Deletes the item
+| Document (non-existing)   | /users/123      | Error                    | Error                     | Error                       | Error
+| Collection (existing)     | /users          | Retrieves the collection | Create an additional item | Error                       | Error*
+| Collection (non-existing) | /users          | Error                    | Error                     | Error                       | Error
+| Store (root)              | /bookmarks      | Retrieves the collection | Error                     | Error                       | Error
+| Store (item existing)     | /bookmarks/test | Retrieves the item       | Error                     | Updates item                | Deletes the item
+| Store (item non-existing) | /bookmarks/test | Error                    | Error                     | Creates the item            | Error
+| Controller                | /email/send     | Error                    | Executes the command      | Error                       | Error
 
-In the case of POSTing against an existing document resource or PUTing against a collection resource, the recommendation is to return an error response, rather than allowing the operation.
+* Note that performing a DELETE on a collection returns an error response. The reason is because DELETE should be idempotent. If the collection is deleted, then repeated requests could end up deleting different collections that have been repopulated.
