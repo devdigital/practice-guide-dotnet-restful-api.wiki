@@ -19,6 +19,7 @@
         * [Read][crud-read]
         * [Update][crud-update]
         * [Delete][crud-delete]
+    * [Caching][caching]
 * Implementation
     * [Stay Agnostic][stay-agnostic]
     * [Web API][web-api]
@@ -42,6 +43,7 @@
 [crud-read]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Read
 [crud-update]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Update
 [crud-delete]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Delete
+[caching]: /devdigital/practice-guide-dotnot-restful-api/wiki/Caching
 
 [stay-agnostic]: /devdigital/practice-guide-dotnet-restful-api/wiki/Stay-Agnostic
 [web-api]: /devdigital/practice-guide-dotnet-restful-api/wiki/Web-API
