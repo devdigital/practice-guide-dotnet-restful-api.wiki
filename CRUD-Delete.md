@@ -10,7 +10,7 @@ DELETE /users/{userId}
 
 ## Deletes Should Result in the Document Resource Being Unavailable
 
-DELETE has a specific meaning, and should only be used to actually remove resources. 
+DELETE has a specific meaning, and should only be used to remove resources from collections or stores. 
 
 In other words if a client performs a DELETE request on a document resource, it must receive a 404 ('Not Found') response on any subsequent GET to the same URI. The server shouldn't do any form of 'soft' delete when the DELETE verb is used.
 
