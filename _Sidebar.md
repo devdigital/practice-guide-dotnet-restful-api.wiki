@@ -24,6 +24,8 @@
     * [Filtering][filtering]
     * [Searching][searching]
     * [Caching][caching]
+    * [Versioning][versioning]
+    * [Security][security]
 * Implementation
     * [Stay Agnostic][stay-agnostic]
     * [Web API][web-api]
