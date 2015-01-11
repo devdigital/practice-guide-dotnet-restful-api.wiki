@@ -1,4 +1,4 @@
-## Use POST to Insert a New 
+## Use POST to Insert a New Resource Into A Collection Resource
 
 ```
 POST /documents
@@ -7,6 +7,17 @@ POST /documents
     ...
 }
 ```
+
+## Use PUT to Insert a New Resource Into A Store Resource
+
+```
+PUT /bookmarks/my-bookmark
+{
+...
+}
+```
+
+The difference here is that with a store resource, the client chooses the identifier (in this case 'my-bookmark'), and so the operation is idempotent, unlike a POST against a collection resource where the server adds the resource and generates the identifier.
 
 ## Use Status Code 201 ('Created') To Indicate a Successful Resource Creation
 
