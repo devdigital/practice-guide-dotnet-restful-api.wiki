@@ -2,7 +2,7 @@
 
 TODO
 
-## Favour camelCase in JSON Responses
+## Use camelCase in JSON Responses
 
 TODO
 
