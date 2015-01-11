@@ -19,6 +19,7 @@
         * [Read][crud-read]
         * [Update][crud-update]
         * [Delete][crud-delete]
+    * [Controller Resources][controller-resources]
     * [Caching][caching]
 * Implementation
     * [Stay Agnostic][stay-agnostic]
@@ -43,6 +44,7 @@
 [crud-read]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Read
 [crud-update]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Update
 [crud-delete]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Delete
+[controller-resources]: /devdigital/practice-guide-dotnet-restful-api/wiki/Controller-Resources
 [caching]: /devdigital/practice-guide-dotnet-restful-api/wiki/Caching
 
 [stay-agnostic]: /devdigital/practice-guide-dotnet-restful-api/wiki/Stay-Agnostic
