@@ -35,7 +35,7 @@ You should use plurals to represent a collection of resources. Clients can perfo
 /users/{username}/favourites
 ```
 
-#### Use Verbs for Controller Resource URIs
+#### Use Verbs for Controller Resources
 
 **Recommended**
 
