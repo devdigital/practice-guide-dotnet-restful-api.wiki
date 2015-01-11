@@ -30,6 +30,7 @@ Alternatively, you could design this using a controller resource (which should b
 
 ```
 POST /documents/{documentId}/read
+POST /documents/{documentId}/unread
 ```
 
 The choice should come down to how much flexibility you wish to give to clients, vs how easy the API is for a client to consume. The controller resource is easier for a client to use, but doesn't offer them the ability to update many properties at once, which the PATCH approach allows.
