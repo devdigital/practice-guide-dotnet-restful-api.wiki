@@ -15,5 +15,3 @@ The next level of service (level two) hosts many URI addressable resources, and 
 #### Level Three Services
 
 The most web-aware level of service (level three) adds hypermedia as the engine of application state (HATEOAS). This means that the representations of resources contain URI links to other resources in which consuming clients of the service may be interested. This offers a further level of decoupling between the clients and the API server, as clients are told the location of resources by the service, rather than having to have explict knowledge of them.
-
-[Web API](http://www.asp.net/web-api) allows us to focus on developing *level two services or above*.
