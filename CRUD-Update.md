@@ -31,7 +31,9 @@ In cases where the request entity is well shaped and contains valid property typ
 
 For example, if a user attempts to update their password to a blacklisted word:
 
+```
 PUT /users/{userId}
 {
     "password": "blacklisted"
 }
+```
