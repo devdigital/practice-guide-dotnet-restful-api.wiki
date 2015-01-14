@@ -1,6 +1,6 @@
 TODO
 
-[Web API](http://www.asp.net/web-api) is Microsoft's recommended framework for developing RESTful services.
+[Web API](http://www.asp.net/web-api) is Microsoft's recommended framework for developing RESTful services. It allows us to focus on developing *level two services or above*.
 
 ### Authentication
 
