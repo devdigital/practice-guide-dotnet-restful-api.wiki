@@ -15,7 +15,7 @@ PUT /documents/{documentId}
 
 TODO
 
-#### Use Status Code 415 ('Unsupported Media Type') is the Request Entity Is In An Unsupported Format
+#### Use Status Code 415 ('Unsupported Media Type') if the Request Entity Is In An Unsupported Format
 
 If your API supports JSON only for example, and the client sends a request body in XML (specifying the XML Mime Type as the request Content-Type header), use a 415 status code in the response to signify to the client that the format is unsupported.
 
