@@ -3,7 +3,7 @@
 * Concepts
     * [REST][rest]
     * [URIs][uris]
-    * [Levels of Service][Levels-of-Service]
+    * [Levels of Service][levels-of-service]
     * [Resources vs Representations][resources-vs-representations]
     * [Resource Types][resource-types]
     * [Media Types][media-types]
