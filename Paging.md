@@ -19,7 +19,7 @@ GET /documents?page=1&pageSize=25
   },
   "items": [
     {
-      "id": "8bf84292-2ba7-4605-a77c-054a55b64085",
+      "id": "<guid>",
       "username": "example@example.com",
       "forename": "..."
     }
