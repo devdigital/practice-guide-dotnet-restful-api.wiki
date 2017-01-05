@@ -33,6 +33,15 @@ responses:
 
 ...
 definitions:
+  ErrorResponse:
+    type: object
+    properties:
+      message:
+        type: string
+      errors:
+        type: array
+        items:
+          $ref: '#/definitions/Error'
   Error:
     type: object
     properties:
