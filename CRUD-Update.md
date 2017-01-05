@@ -37,3 +37,9 @@ PUT /users/{userId}
     "password": "blacklisted"
 }
 ```
+
+#### Use Status Code 409 ('Conflict') if a resource already exists or there is an edit conflict
+
+If you are performing a PUT update, or a POST creation, and a unique constraint is violated, then use a 409 status response code.
+
+You should also use this code if there is an edit conflict - for example any optimistic or pessimistic locking in concurrent systems.
