@@ -21,6 +21,7 @@
         * [Delete][crud-delete]
     * [Controller Resources][controller-resources]
     * [Paging][paging]
+    * [Error Reporting][error-reporting]
     * [Filtering][filtering]
     * [Searching][searching]
     * [Caching][caching]
@@ -52,6 +53,7 @@
 [crud-delete]: /devdigital/practice-guide-dotnet-restful-api/wiki/CRUD-Delete
 [controller-resources]: /devdigital/practice-guide-dotnet-restful-api/wiki/Controller-Resources
 [paging]: /devdigital/practice-guide-dotnet-restful-api/wiki/Paging
+[error-reporting]: /devdigital/practice-guide-dotnet-restful-api/wiki/Error-Reporting
 [filtering]: /devdigital/practice-guide-dotnet-restful-api/wiki/Filtering
 [searching]: /devdigital/practice-guide-dotnet-restful-api/wiki/Searching
 [caching]: /devdigital/practice-guide-dotnet-restful-api/wiki/Caching
