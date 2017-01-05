@@ -4,4 +4,4 @@ When developing a level three service, the URIs of associated resources are defi
 
 However, it's still important no matter what level of service you are developing to use URIs that are 'cool'. 
 
-It's particularly important if you are developing a level two service, as the client must reference your URIs directly, and therefore it's vital that your URIs do not change, as this would break existing clients. Therefore, the URI should be the driver for your API design.
+It's particularly important if you are developing a level two service, as the client must reference your URIs directly, and therefore it's vital that your URIs do not change, as this would break existing clients. Therefore, *the URI should be the driver for your API design*.
