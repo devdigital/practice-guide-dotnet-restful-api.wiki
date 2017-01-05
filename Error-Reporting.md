@@ -7,7 +7,7 @@ Example
   "message": "...",
   "errors": [
     {
-      "resource": "User",
+      "resource": "user",
       "field": "forename",
       "code": "missing-field"
     }
