@@ -32,6 +32,7 @@ responses:
       $ref: '#/definitions/ErrorResponse'
 
 ...
+
 definitions:
   ErrorResponse:
     type: object
