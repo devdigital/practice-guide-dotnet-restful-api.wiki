@@ -23,13 +23,13 @@ If your API supports JSON only for example, and the client sends a request body 
 
 If the client has not formed the entity correctly in the request, then use a 400 status code response. This informs the client that they shouldn't repeat the request without modifications.
 
-For example, the client may have missed a required property, or the data type for a property may be invalid.
+For example, the client may have specified an `age` field as a string, rather than the expected number, or they may have missed a required field completely from the request body. 
 
 #### Use Status Code 422 ('Unprocessable Entity') if the Request Entity Is Semantically Inaccurate
 
 In cases where the request entity is well shaped and contains valid property types, but the entity is still unprocessable, use a 422 status response code.
 
-For example, if a user attempts to update their password to a blacklisted word:
+For example, if a string field is an invalid length, or a number field invalidates the minimum/maximum values, or if a user attempts to update their password to a blacklisted word:
 
 ```
 PUT /users/{userId}
