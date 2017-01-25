@@ -42,6 +42,8 @@ GET /documents?page=1&pageSize=25
 }
 ```
 
+Clients should use the `totalItems` paging property to determine when to show a 'no items' message.
+
 #### Within Swagger
 
 ```
