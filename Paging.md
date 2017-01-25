@@ -27,6 +27,21 @@ GET /documents?page=1&pageSize=25
 }
 ```
 
+#### Return a standard response when no items are found
+
+```
+{
+  "paging": {
+      "currentPage": 0,
+      "pageSize": 25,
+      "itemsOnPage": 0,
+      "totalPages": 0,
+      "totalItems": 0
+  },
+  "items": []
+}
+```
+
 #### Within Swagger
 
 ```
