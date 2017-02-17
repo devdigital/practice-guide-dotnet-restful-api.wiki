@@ -32,7 +32,7 @@ GET /documents?page=1&pageSize=25
 ```
 {
   "paging": {
-      "currentPage": 1,
+      "currentPage": 0,
       "pageSize": 25,
       "itemsOnPage": 0,
       "totalPages": 0,
